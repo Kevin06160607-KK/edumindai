@@ -1,0 +1,2 @@
+# edumindai
+AI
